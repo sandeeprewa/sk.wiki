@@ -1,11 +1,5 @@
 
-
-
-
-
-
-
-
+    
 SQL> desc STUDENT_REGISTRATION_RECORD
  Name                                      Null?    Type
  ----------------------------------------- -------- ----------------------------
@@ -80,3 +74,4 @@ SQL> desc PARENT_DETAIL_TABLE;
  MOTHERNAME                                         VARCHAR2(255 CHAR)
  MOTHEROCCUPATION                                   VARCHAR2(255 CHAR)
  STUDENT_ID                                         NUMBER(19)
+   
